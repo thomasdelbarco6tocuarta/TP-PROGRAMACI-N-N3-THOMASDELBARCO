@@ -1,0 +1,22 @@
+Conversación con IA
+yo: Mi switch funciona, pero si pongo prioridad 4 me muestra undefined. ¿Cómo lo arreglo?
+IA: Tenés que agregar un default en tu switch. Ese bloque se ejecuta cuando la opción no coincide con ningún case. 
+
+yo:no seria necesario qur el valor ingresado en stock no sea un numero negativo o texto?
+IA:Exacto 🌟, ahí está la clave: el programa no debería aceptar valores negativos ni texto como stock válido. Por eso en el te recomiendo agregar a tu codigo validaciones iniciales como dos filtros:Validación numérica → usamos isNaN(stock) para detectar si lo ingresado no es un número.Si el usuario escribe "abc" o deja vacío, se dispara el error: "Error: el valor ingresado no es numérico."Validación negativa → verificamos stock < 0.Si el usuario pone -5, se dispara el error: "Error: el stock no puede ser negativo."Solo si pasa ambas validaciones, el programa entra al bloque principal y evalúa con if, else if, else.
+
+yo: es necesario usar el break
+IA: Sí, Thomas 🌙, en un switch es necesario usar break en cada caso (salvo que quieras que el programa siga ejecutando los siguientes bloques).👉 Te explico con detalle:Break en switch:
+El break corta la ejecución del switch cuando encuentra un caso válido.
+Sin break, el programa entra en el caso correcto pero sigue ejecutando los demás casos hasta encontrar otro break o terminar el switch.
+
+yo: como convierto el valor de una variable a numero
+IA: Number()
+Convierte el valor directamente a tipo numérico.javascriptCopiarlet stock = Number(prompt("Ingrese stock:"));👉 Si el usuario escribe "10", se convierte en 10.
+👉 Si escribe "abc", devuelve NaN (Not a Number).
+
+Actividad 4
+1, Las usaria en situaciones en las que necesitaria realizar condiciones mas simples
+2, La usaria en caso de necesitar condiciones multiples de manera organizada
+3, la consulta que mas me sirvio fue: como se cambia el valor de string a numerico a una variable
+4, aprendi el valor que tiene la IA

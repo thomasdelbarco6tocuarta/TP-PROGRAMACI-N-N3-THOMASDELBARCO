@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let opcion = prompt("ingrese el numero del componente del 1 al 5:");
+        opcion=Number(opcion)
+        if (isNaN(opcion)) {
+            alert("Error: debe ingresar un número.");
+        } else {
+            switch (opcion) {
+                case 1:
+                    alert("Registrar número de serie y estado general");
+                    break;
+                case 2:
+                    alert("Controlar temperatura durante el funcionamiento");
+                    break;
+                case 3:
+                    alert("Ejecutar una prueba de rendimiento");
+                    break;
+                case 4:
+                    alert("Verificar espacio disponible y estado del almacenamiento");
+                    break;
+                case 5:
+                    alert("Comprobar conexiones eléctricas");
+                    break;
+                default:
+                    alert("Opción inválida. Ingrese un número entre 1 y 5.");
+                }
+            } console.log("componente seleccionado:", opcion)
+    </script>
+</body>
+</html>

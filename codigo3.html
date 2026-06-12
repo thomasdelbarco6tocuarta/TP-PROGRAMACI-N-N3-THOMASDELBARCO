@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let equipo = prompt("ingrese el nombre del equipo")
+        let prioridad = prompt("ingrese el nivel de prioridad 1=baja, 2=media, 3=alta:")
+        prioridad = Number(prioridad)
+         let mensajePrioridad;
+            switch (prioridad) {
+            case 1:
+                mensajePrioridad = "La tarea puede programarse para los próximos días.";
+                break;
+            case 2:
+                mensajePrioridad = "La tarea debe realizarse esta semana.";
+                break;
+            case 3:
+                mensajePrioridad = "La tarea requiere atención inmediata.";
+                break;
+            default:
+                mensajePrioridad = "Error: nivel de prioridad invalido";
+            }
+            let dias = Number(prompt("Ingrese la cantidad de días transcurridos desde que se reportó el problema:"));
+            let estadoSeguimiento;
+                if (dias < 3) {
+                estadoSeguimiento = "Seguimiento normal.";
+                } else if (dias >= 3 && dias <= 7) {
+                estadoSeguimiento = "Realizar control del estado de la tarea.";
+                } else {
+                estadoSeguimiento = "Generar alerta por demora.";
+                }
+                alert(
+                    "Equipo: " + equipo +
+                    "\nPrioridad: " + prioridad +
+                    "\nMensaje de prioridad: " + mensajePrioridad +
+                    "\nDías transcurridos: " + dias +
+                    "\nEstado de seguimiento: " + estadoSeguimiento
+                    );
+
+                    console.log("Equipo:", equipo);
+                    console.log("Prioridad:", prioridad);
+                    console.log("Mensaje de prioridad:", mensajePrioridad);
+                    console.log("Días transcurridos:", dias);
+                    console.log("Estado de seguimiento:", estadoSeguimiento);
+    </script>
+</body>
+</html>

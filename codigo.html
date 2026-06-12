@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let componentes = prompt("componente a ingresar")
+        let stock = prompt("ingrese la cantidad en stock")
+        stock = Number(stock);
+
+        if (isNaN(stock) || stock < 0) {
+            alert("Error: el valor ingresado no es válido.");
+        } else {
+            if (stock < 3) {
+                estado = "Pedido urgente";
+            } else if (stock >= 3 && stock <= 10) {
+                estado = "Stock bajo, considerar reponer";
+            } else if (stock > 10) {
+                estado = "Stock suficiente";
+            }
+        }
+        alert(
+            "Componente: " + componentes +
+            "\nCantidad actual: " + stock +
+            "\nEstado: " + estado
+            );
+
+            console.log("Componente:", componente);
+            console.log("Cantidad actual:", stock);
+            console.log("Estado:", estado);
+        
+    </script>
+</body>
+</html>
